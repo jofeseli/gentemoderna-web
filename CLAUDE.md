@@ -356,3 +356,7 @@ Verificado en producción:
 - **Firma de cierre** en el pie de las 7 páginas con footer: el texto gris «Gente Moderna» se sustituye por el logotipo escrito a mano + rayita magenta (`var(--accent)`) + `gentemoderna.com`, en línea. Clase `.footer-sign` + `.footer-logo .light/.dark` (blanco automático en modo oscuro) + `.sign-rule`. La página de ventas Mapa de Fugas no lleva pie, a propósito. Publicado.
 - **Fix banner no-cookies en móvil**: los dos botones iban en fila y el segundo se salía de pantalla. El `<div>` inline pasa a clase `.cookie-actions`; en móvil (≤640px) botones apilados a ancho completo; en escritorio siguen en fila. Publicado.
 - Identidad: pasos hechos 1 (paleta) y 3 (firma). Paso 2 (Roboto Condensed) descartado: mantiene la letra actual. Panda rojo sigue sin usar (reservado para un sitio con gancho: Banana, 404 o email de bienvenida).
+
+## Sesión 2026-11-30 — VSL en la página de ventas del Mapa de Fugas
+
+- Vídeo de ventas (1:55, 1920×1080, 7,4 MB) encima del primer botón de compra: `assets/mapa-de-fugas-vsl.mp4` con portada `assets/mapa-de-fugas-vsl-portada.png`. Etiqueta `<video controls playsinline preload="metadata">`, sin reproducción automática. Clase `.vsl` en el `<style>` de la propia página. Publicado.
